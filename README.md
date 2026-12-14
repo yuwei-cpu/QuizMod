@@ -49,6 +49,6 @@ node tools/validate-bank.cjs examples/schema-1.2-demo.json
 
 由 yuwei-cpu 主导维护，感谢参与初期开发及功能合并的同学。贡献者署名可按本人意愿补充。
 
-计划采用 MIT 许可证，详见 `LICENSE.proposed`。第三方库保留各自许可；见 `THIRD_PARTY_NOTICES.md`。在许可核查完成之前，本包仅作为私有仓库发布准备材料，不宣称已完成开源发布。
+QuizMod 原创代码采用 [MIT 许可证](LICENSE)。第三方库保留各自许可；参见 [第三方许可说明](THIRD_PARTY_NOTICES.md) 和 [已收集的许可证原文](licenses/THIRD_PARTY_LICENSES.txt)。完整依赖版本及传递依赖仍需原始工程核查，因此本仓库暂为私有发布准备仓库，不宣称已完成公开发行。
 
 本仓库不分发学校考试题库、个人学习记录或第三方受版权保护的题目。用户应自行确认所使用题目的授权。

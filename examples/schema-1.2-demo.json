@@ -1,0 +1,704 @@
+{
+  "schemaVersion": "1.2",
+  "bank": {
+    "id": "schema11-demo",
+    "name": "Schema 1.2 格式演示（非正式学习题库）",
+    "version": "1.1.0",
+    "sourceFile": "原创格式示例",
+    "updatedAt": "2026-12-14T00:00:00Z",
+    "textbook": {
+      "name": "无（原创示例）"
+    },
+    "compatibility": {
+      "minSoftwareVersion": "2.0.7",
+      "fullSoftwareVersion": "2.0.7",
+      "requiredFeatures": [
+        "choice",
+        "quality_isolation",
+        "b_groups"
+      ],
+      "optionalFeatures": [
+        "structured_explanation",
+        "knowledge_tree",
+        "bank_details",
+        "incremental_update"
+      ]
+    },
+    "parsedAt": "2026-12-14T00:00:00Z",
+    "stats": {
+      "total": 8,
+      "verified": 6,
+      "pending": 2,
+      "byType": {
+        "single": 2,
+        "multiple": 1,
+        "truefalse": 2,
+        "b": 3
+      },
+      "skipped": {}
+    }
+  },
+  "chapters": [
+    {
+      "id": "demo-basics",
+      "name": "基础数学",
+      "order": 1,
+      "paragraphRange": [
+        0,
+        0
+      ],
+      "questionCount": 8
+    }
+  ],
+  "knowledgePoints": [
+    {
+      "id": "math",
+      "name": "数学基础"
+    },
+    {
+      "id": "math.arithmetic",
+      "name": "四则运算",
+      "parentId": "math"
+    },
+    {
+      "id": "math.add",
+      "name": "加法",
+      "parentId": "math.arithmetic",
+      "relatedIds": [
+        "math.multiply"
+      ]
+    },
+    {
+      "id": "math.multiply",
+      "name": "乘法",
+      "parentId": "math.arithmetic",
+      "relatedIds": [
+        "math.add"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "schema11-demo-q001",
+      "chapterId": "demo-basics",
+      "type": "single",
+      "number": 1,
+      "stem": "2 + 3 等于多少？",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "grading": {
+        "status": "ready"
+      },
+      "verification": {
+        "kind": "ai_independent",
+        "sources": [
+          "原创示例计算，非教材或教师答案"
+        ]
+      },
+      "knowledgePointIds": [
+        "math.add"
+      ],
+      "difficulty": 1,
+      "teaching": {
+        "core": "2 加 3 等于 5。",
+        "options": {
+          "A": "错误，少算了1。",
+          "B": "正确。",
+          "C": "错误，多算了1。"
+        },
+        "reasoning": "从2开始向上计数3次：3、4、5。",
+        "confusions": "注意加法与乘法不同。",
+        "textbook": {
+          "name": "无（原创示例）",
+          "chapter": "四则运算",
+          "topic": "整数加法"
+        }
+      },
+      "relatedQuestionIds": [
+        "schema11-demo-q002"
+      ],
+      "revision": 1,
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "verifyNote": "",
+      "verified": true,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "2 加 3 等于 5。\n【逐选项解析】\nA. 错误，少算了1。\nB. 正确。\nC. 错误，多算了1。\n从2开始向上计数3次：3、4、5。\n注意加法与乘法不同。\n无（原创示例） · 四则运算 · 整数加法",
+      "contentHash": "4c1a09586a0de541d09a6518186c92a3bf6068a9",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        },
+        {
+          "id": "math.arithmetic",
+          "name": "四则运算",
+          "path": "数学基础 / 四则运算"
+        },
+        {
+          "id": "math.add",
+          "name": "加法",
+          "path": "数学基础 / 四则运算 / 加法"
+        }
+      ]
+    },
+    {
+      "id": "schema11-demo-q002",
+      "chapterId": "demo-basics",
+      "type": "multiple",
+      "number": 2,
+      "stem": "哪些算式结果等于6？",
+      "options": [
+        {
+          "key": "A",
+          "text": "2×3"
+        },
+        {
+          "key": "B",
+          "text": "3+3"
+        },
+        {
+          "key": "C",
+          "text": "2+3"
+        },
+        {
+          "key": "D",
+          "text": "3×3"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "grading": {
+        "status": "ready"
+      },
+      "verification": {
+        "kind": "ai_independent",
+        "sources": [
+          "原创示例计算，非教材或教师答案"
+        ]
+      },
+      "knowledgePointIds": [
+        "math.add",
+        "math.multiply"
+      ],
+      "teaching": {
+        "core": "A、B均等于6。",
+        "options": {
+          "A": "正确，2乘3为6。",
+          "B": "正确，3加3为6。",
+          "C": "错误，等于5。",
+          "D": "错误，等于9。"
+        }
+      },
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "difficulty": null,
+      "verifyNote": "",
+      "verified": true,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "A、B均等于6。\n【逐选项解析】\nA. 正确，2乘3为6。\nB. 正确，3加3为6。\nC. 错误，等于5。\nD. 错误，等于9。",
+      "contentHash": "4bb2a8ae95a77259061ff991515dff4383f8a6d1",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        },
+        {
+          "id": "math.arithmetic",
+          "name": "四则运算",
+          "path": "数学基础 / 四则运算"
+        },
+        {
+          "id": "math.add",
+          "name": "加法",
+          "path": "数学基础 / 四则运算 / 加法"
+        },
+        {
+          "id": "math.multiply",
+          "name": "乘法",
+          "path": "数学基础 / 四则运算 / 乘法"
+        }
+      ]
+    },
+    {
+      "id": "schema11-demo-q003",
+      "chapterId": "demo-basics",
+      "type": "truefalse",
+      "number": 3,
+      "stem": "3×4=12。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "T"
+      ],
+      "grading": {
+        "status": "ready"
+      },
+      "verification": {
+        "kind": "ai_independent",
+        "sources": [
+          "原创示例计算，非教材或教师答案"
+        ]
+      },
+      "knowledgePointIds": [
+        "math.multiply"
+      ],
+      "teaching": {
+        "core": "3个4相加为12。"
+      },
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "difficulty": null,
+      "verifyNote": "",
+      "verified": true,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "3个4相加为12。",
+      "contentHash": "58f7bcefe3d0848327a3d9de75e87d4ad7f62994",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        },
+        {
+          "id": "math.arithmetic",
+          "name": "四则运算",
+          "path": "数学基础 / 四则运算"
+        },
+        {
+          "id": "math.multiply",
+          "name": "乘法",
+          "path": "数学基础 / 四则运算 / 乘法"
+        }
+      ]
+    },
+    {
+      "id": "schema11-demo-q004",
+      "chapterId": "demo-basics",
+      "type": "single",
+      "number": 4,
+      "stem": "此题缺失必要条件，x等于多少？",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        }
+      ],
+      "answer": [],
+      "grading": {
+        "status": "disputed",
+        "referenceAnswer": [
+          "A"
+        ],
+        "flags": [
+          "disputed"
+        ]
+      },
+      "verification": {
+        "kind": "ai_independent",
+        "sources": [
+          "原创示例计算，非教材或教师答案"
+        ]
+      },
+      "knowledgePointIds": [
+        "math"
+      ],
+      "teaching": {
+        "core": "题干未给出任何约束，不能判分。"
+      },
+      "revision": 1,
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "difficulty": null,
+      "verifyNote": "",
+      "verified": false,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "题干未给出任何约束，不能判分。",
+      "contentHash": "964a08dc5a2de38db867deda9db6dc5fe732b477",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        }
+      ]
+    },
+    {
+      "id": "schema11-demo-q005",
+      "chapterId": "demo-basics",
+      "type": "truefalse",
+      "number": 5,
+      "stem": "未给出完整命题。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [],
+      "grading": {
+        "status": "pending"
+      },
+      "verification": {
+        "kind": "unreviewed"
+      },
+      "knowledgePointIds": [
+        "math"
+      ],
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "difficulty": null,
+      "verifyNote": "",
+      "verified": false,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "",
+      "contentHash": "cdb1933be21c5f3bfc17a491aa36827ff6d69fab",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        }
+      ]
+    },
+    {
+      "id": "schema11-demo-q006",
+      "chapterId": "demo-basics",
+      "type": "b",
+      "bGroupId": "schema12-demo-b001",
+      "number": 6,
+      "stem": "1 + 2 等于多少？",
+      "options": [],
+      "answer": [
+        "A"
+      ],
+      "grading": {
+        "status": "ready"
+      },
+      "verification": {
+        "kind": "ai_independent",
+        "sources": [
+          "原创计算示例"
+        ]
+      },
+      "teaching": {
+        "core": "1 加 2 等于 3。",
+        "options": {
+          "A": "正确。",
+          "B": "错误，与计算结果不同。",
+          "C": "错误，与计算结果不同。",
+          "D": "错误，与计算结果不同。"
+        }
+      },
+      "knowledgePointIds": [
+        "math.add"
+      ],
+      "difficulty": 1,
+      "revision": 1,
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "verifyNote": "",
+      "verified": true,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "1 加 2 等于 3。\n【逐选项解析】\nA. 正确。\nB. 错误，与计算结果不同。\nC. 错误，与计算结果不同。\nD. 错误，与计算结果不同。",
+      "contentHash": "42440d9b70aa8f47ef53f1b07e5add9faf3d8c90",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        },
+        {
+          "id": "math.arithmetic",
+          "name": "四则运算",
+          "path": "数学基础 / 四则运算"
+        },
+        {
+          "id": "math.add",
+          "name": "加法",
+          "path": "数学基础 / 四则运算 / 加法"
+        }
+      ]
+    },
+    {
+      "id": "schema11-demo-q007",
+      "chapterId": "demo-basics",
+      "type": "b",
+      "bGroupId": "schema12-demo-b001",
+      "number": 7,
+      "stem": "2 + 2 等于多少？",
+      "options": [],
+      "answer": [
+        "B"
+      ],
+      "grading": {
+        "status": "ready"
+      },
+      "verification": {
+        "kind": "ai_independent",
+        "sources": [
+          "原创计算示例"
+        ]
+      },
+      "teaching": {
+        "core": "2 加 2 等于 4。",
+        "options": {
+          "A": "错误，与计算结果不同。",
+          "B": "正确。",
+          "C": "错误，与计算结果不同。",
+          "D": "错误，与计算结果不同。"
+        }
+      },
+      "knowledgePointIds": [
+        "math.add"
+      ],
+      "difficulty": 1,
+      "revision": 1,
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "verifyNote": "",
+      "verified": true,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "2 加 2 等于 4。\n【逐选项解析】\nA. 错误，与计算结果不同。\nB. 正确。\nC. 错误，与计算结果不同。\nD. 错误，与计算结果不同。",
+      "contentHash": "79a2fd3e0c6947e2f6e216d79588836549e5d9ea",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        },
+        {
+          "id": "math.arithmetic",
+          "name": "四则运算",
+          "path": "数学基础 / 四则运算"
+        },
+        {
+          "id": "math.add",
+          "name": "加法",
+          "path": "数学基础 / 四则运算 / 加法"
+        }
+      ]
+    },
+    {
+      "id": "schema11-demo-q008",
+      "chapterId": "demo-basics",
+      "type": "b",
+      "bGroupId": "schema12-demo-b001",
+      "number": 8,
+      "stem": "3 + 3 等于多少？",
+      "options": [],
+      "answer": [
+        "D"
+      ],
+      "grading": {
+        "status": "ready"
+      },
+      "verification": {
+        "kind": "ai_independent",
+        "sources": [
+          "原创计算示例"
+        ]
+      },
+      "teaching": {
+        "core": "3 加 3 等于 6。",
+        "options": {
+          "A": "错误，与计算结果不同。",
+          "B": "错误，与计算结果不同。",
+          "C": "错误，与计算结果不同。",
+          "D": "正确。"
+        }
+      },
+      "knowledgePointIds": [
+        "math.add"
+      ],
+      "difficulty": 1,
+      "revision": 1,
+      "bankId": "schema11-demo",
+      "chapterName": "基础数学",
+      "occurrence": 1,
+      "tags": [],
+      "verifyNote": "",
+      "verified": true,
+      "createdAt": "2026-12-14T00:00:00Z",
+      "updatedAt": "2026-12-14T00:00:00Z",
+      "source": {
+        "paragraphRange": [
+          0,
+          0
+        ],
+        "answerParagraph": null,
+        "rawAnswer": "",
+        "rawBlock": ""
+      },
+      "explanation": "3 加 3 等于 6。\n【逐选项解析】\nA. 错误，与计算结果不同。\nB. 错误，与计算结果不同。\nC. 错误，与计算结果不同。\nD. 正确。",
+      "contentHash": "419a76ba3392f355d32e39214c78506918ed32e7",
+      "knowledgePaths": [
+        {
+          "id": "math",
+          "name": "数学基础",
+          "path": "数学基础"
+        },
+        {
+          "id": "math.arithmetic",
+          "name": "四则运算",
+          "path": "数学基础 / 四则运算"
+        },
+        {
+          "id": "math.add",
+          "name": "加法",
+          "path": "数学基础 / 四则运算 / 加法"
+        }
+      ]
+    }
+  ],
+  "bGroups": [
+    {
+      "id": "schema12-demo-b001",
+      "bankId": "schema11-demo",
+      "chapterId": "demo-basics",
+      "sharedOptions": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "questionIds": [
+        "schema11-demo-q006",
+        "schema11-demo-q007",
+        "schema11-demo-q008"
+      ],
+      "number": 1
+    }
+  ]
+}

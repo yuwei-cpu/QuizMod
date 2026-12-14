@@ -1,0 +1,9 @@
+*.backup.json
+*.bak
+*.local
+.env
+.env.*
+node_modules/
+.DS_Store
+private/
+backups/
